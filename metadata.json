@@ -1,0 +1,6 @@
+{
+  "name": "CRT + ICT OTE Terminal",
+  "description": "Live Deriv market terminal with Candle Range Theory (CRT) and ICT Fibonacci Optimal Trade Entry (OTE) analysis on M5 price action.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
